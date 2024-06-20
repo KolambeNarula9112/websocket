@@ -20,6 +20,7 @@ class MyApp extends StatelessWidget {
       home: MyHomePage(
         channel: IOWebSocketChannel.connect(
           "ws://echo.websocket.org",
+          //"ws://safewent.com:8000",
         ),
       ),
     );
